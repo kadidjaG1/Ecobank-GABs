@@ -1,0 +1,15 @@
+# ============================================
+# DONNÉES BANCAIRES RÉELLES — JAMAIS PUBLIER
+# Journaux ATM contenant numéros de comptes,
+# cartes et références de transactions.
+# ============================================
+*.journal.txt
+journal-vide.txt
+journal_*.txt
+
+# Fichiers système
+Thumbs.db
+.DS_Store
+
+# Configuration locale / secrets éventuels
+.env
